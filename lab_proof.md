@@ -44,6 +44,12 @@ All three were triggered **implicitly** (the skill name was not mentioned in the
 
 The brief suggests a "this skill does…" style description; I rewrote each as imperative **"Use this skill when…"**, added the phrases people actually say without naming the skill (for the retro: "before I move on", "what did I learn"), and added a **"Do not use for…"** clause so near-miss prompts (mid-task work, open bugs, weekly reviews) stay quiet.
 
+Per skill:
+
+- **post-task-retro:** I changed the description to fire *after* a task is wrapped up even if I never say "retro", by adding phrases like "what did I learn" and "before I move on", and excluded work in progress.
+- **error-autopsy:** I changed the description to list the real symptoms (failed runs, stack traces, red CI, broken installs, "this broke and I don't know why") instead of the word "autopsy", and excluded new feature work.
+- **weekly-skill-review:** I changed the description to require *several* notes or the end of the week, so a single "what did I learn" goes to the retro, and excluded single tasks, single errors and planning tomorrow.
+
 ## CFU
 
 1. **Goal and artifact:** Author three reflection skills for my coding assistant. Artifacts: three `SKILL.md` files in `~/.agents/skills/` (copies in `skills/`).
